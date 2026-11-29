@@ -1,6 +1,7 @@
 ### Journal Reviewer
 
 - Applied Energy
+- Energy
 - Journal of Energy Storage
 - International Journal of Electrical Power & Energy Systems
 - Sustainable Energy, Grids and Networks
